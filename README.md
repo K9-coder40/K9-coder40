@@ -1,8 +1,6 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:0e7490,100:4fc3f7&height=180&section=header&text=Ephantus%20Langat&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Full-Stack%20Web%20%26%20Android%20Developer%20%7C%20Kenya&descAlignY=58&descSize=18" width="100%" />
-</div>
-
-<div align="center">
+  <h1>Ephantus Langat</h1>
+  <p><strong>Full-Stack Web &amp; Android Developer | Kenya</strong></p>
   <a href="https://readme-typing-svg.demolab.com/">
     <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=22&pause=1000&color=4FC3F7&center=true&vCenter=true&width=680&lines=Building+web+%26+Android+apps+that+solve+real+problems;Django+%7C+M-Pesa+APIs+%7C+Kotlin+%26+Jetpack+Compose;Shipping+from+Kenya" alt="Typing SVG" />
   </a>
@@ -86,7 +84,3 @@ I build software that solves everyday local problems — from PSV travel booking
 ## 💡 Philosophy
 
 > "Build real things. Ship consistently. Keep improving."
-
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:4fc3f7,50:0e7490,100:0d1117&height=100&section=footer" width="100%" />
-</div>

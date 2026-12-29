@@ -72,8 +72,6 @@ I build software that solves everyday local problems — from PSV travel booking
   <img height="150" src="profile/top-langs.svg" alt="Top languages" />
 </div>
 
-<img src="assets/divider.svg" width="100%" alt="" />
-
 ## 🎯 What I'm Building Toward
 
 - Shipping scalable web and Android systems used daily across East Africa

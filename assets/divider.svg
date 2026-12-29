@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 6" width="900" height="6">
+<style>.f{animation:f 4s ease-in-out infinite alternate}@keyframes f{to{transform:translateX(700px)}}@media (prefers-reduced-motion:reduce){.f{animation:none}}</style>
+<rect y="2" width="900" height="2" fill="#30363d"/>
+<rect class="f" width="200" height="6" rx="3" fill="#4FC3F7"/>
+</svg>

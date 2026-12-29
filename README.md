@@ -4,7 +4,7 @@
 
 <div align="center">
   <a href="https://readme-typing-svg.demolab.com/">
-    <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=22&pause=1000&color=4FC3F7&center=true&vCenter=true&width=680&lines=Building+web+%26+Android+apps+that+solve+real+problems;Django+%7C+M-Pesa+APIs+%7C+Kotlin+%26+Jetpack+Compose;Shipping+from+Kenya+%F0%9F%87%B0%F0%9F%87%AA" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=22&pause=1000&color=4FC3F7&center=true&vCenter=true&width=680&lines=Building+web+%26+Android+apps+that+solve+real+problems;Django+%7C+M-Pesa+APIs+%7C+Kotlin+%26+Jetpack+Compose;Shipping+from+Kenya" alt="Typing SVG" />
   </a>
 </div>
 
@@ -23,9 +23,9 @@ I'm **Ephantus Langat (`@E-K9Coder40`)**, a Full-Stack Web & Android Developer a
 
 I build software that solves everyday local problems — from PSV travel booking and M-Pesa payment flows to digital tools for farmers and small clinics. Currently completing the App & Web Development (MIT) program at eMobilis Institute while shipping live web and mobile products.
 
-* **Backend & Web:** Python, Django (`django-daraja` for M-Pesa STK Push), HTML, CSS, Bootstrap, JavaScript
-* **Mobile:** Kotlin, Jetpack Compose, Retrofit, Android Studio
-* **Cloud & Data:** Firebase (Auth & Realtime Database), Supabase, Render, Netlify, GitHub Pages
+- **Backend & Web:** Python, Django (`django-daraja` for M-Pesa STK Push), HTML, CSS, Bootstrap, JavaScript
+- **Mobile:** Kotlin, Jetpack Compose, Retrofit, Android Studio
+- **Cloud & Data:** Firebase (Auth & Realtime Database), Supabase, Render, Netlify, GitHub Pages
 
 ---
 
@@ -57,10 +57,10 @@ I build software that solves everyday local problems — from PSV travel booking
 
 ### 🚀 Selected Projects
 
-* **TravStyleKE** — Unified web & Android travel booking platform built with Django, M-Pesa STK Push integration, Kotlin, and Retrofit ([Live Web](https://travstyle.onrender.com))
-* **TechGri** — Agricultural extension and marketplace web platform ([Live Site](https://techgri.netlify.app))
-* **MobifabrosClinic** — Web and Android app built with Jetpack Compose and Firebase Authentication / Realtime Database
-* **Developer Portfolio** — Explore more work at [k9-coder40.github.io/portfolio](https://k9-coder40.github.io/portfolio/)
+- **TravStyleKE** — Unified web & Android travel booking platform built with Django, M-Pesa STK Push integration, Kotlin, and Retrofit ([Live Web](https://travstyle.onrender.com))
+- **TechGri** — Agricultural extension and marketplace web platform ([Live Site](https://techgri.netlify.app))
+- **MobifabrosClinic** — Web and Android app built with Jetpack Compose and Firebase Authentication / Realtime Database
+- **Developer Portfolio** — Explore more work at [k9-coder40.github.io/portfolio](https://k9-coder40.github.io/portfolio/)
 
 ---
 
@@ -68,7 +68,7 @@ I build software that solves everyday local problems — from PSV travel booking
 
 <div align="center">
   <img height="170" src="https://github-readme-stats.vercel.app/api?username=K9-coder40&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=4fc3f7&icon_color=4fc3f7" />
-  <img height="170" src="https://github-readme-streak-stats.herokuapp.com/?user=K9-coder40&theme=tokyonight&hide_border=true&background=0d1117&ring=4fc3f7&fire=4fc3f7&currStreakLabel=4fc3f7" />
+  <img height="170" src="https://github-readme-streak-stats.herokuapp.com/?user=K9-coder40&theme=tokyonight&hide_border=true&bg_color=0d1117&ring=4fc3f7&fire=4fc3f7&currStreakLabel=4fc3f7" />
 </div>
 
 <div align="center">
@@ -79,9 +79,9 @@ I build software that solves everyday local problems — from PSV travel booking
 
 ## 🎯 What I'm Building Toward
 
-* Shipping scalable web and Android systems used daily across East Africa
-* Bridging software engineering and practical agri-tech solutions for real communities
-* Consistently building, documenting, and open-sourcing tools that help other developers ship faster
+- Shipping scalable web and Android systems used daily across East Africa
+- Bridging software engineering and practical agri-tech solutions for real communities
+- Consistently building, documenting, and open-sourcing tools that help other developers ship faster
 
 ## 💡 Philosophy
 

@@ -64,12 +64,12 @@ I build software that solves everyday local problems — from PSV travel booking
 ### 📊 GitHub Activity & Stats
 
 <div align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=K9-coder40&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=4fc3f7&icon_color=4fc3f7" />
-  <img height="170" src="https://streak-stats.demolab.com/?user=K9-coder40&theme=tokyonight&hide_border=true&background=0d1117&ring=4fc3f7&fire=4fc3f7&currStreakLabel=4fc3f7" />
+  <img height="170" src="profile/stats.svg" alt="GitHub stats" />
+  <img height="170" src="profile/streak.svg" alt="GitHub streak" />
 </div>
 
 <div align="center">
-  <img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=K9-coder40&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=4fc3f7" />
+  <img height="150" src="profile/top-langs.svg" alt="Top languages" />
 </div>
 
 <img src="assets/divider.svg" width="100%" alt="" />

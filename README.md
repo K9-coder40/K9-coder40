@@ -1,28 +1,54 @@
 <div align="center">
   <img src="assets/header.svg" width="100%" alt="Ephantus Langat, Full-Stack Web and Android Developer, Kenya" />
   <a href="https://readme-typing-svg.demolab.com/">
-    <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=22&pause=1000&color=4FC3F7&center=true&vCenter=true&width=680&lines=Building+web+%26+Android+apps+that+solve+real+problems;Django+%7C+M-Pesa+APIs+%7C+Kotlin+%26+Jetpack+Compose;Shipping+from+Kenya" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=22&pause=1000&color=4FC3F7&center=true&vCenter=true&width=680&lines=Websites+%26+Apps+That+Grow+Your+Business;M-Pesa+STK+Push+%26+Automated+Booking+Systems;Fast%2C+Mobile-Ready+%26+Built+for+Kenyan+Businesses" alt="Typing SVG" />
   </a>
 </div>
 
 <div align="center">
-  <img src="https://komarev.com/ghpvc/?username=K9-coder40&label=Profile%20Views&color=0e7490&style=for-the-badge" alt="Profile views" />
   <a href="https://k9-coder40.github.io/portfolio/">
-    <img src="https://img.shields.io/badge/Portfolio-4FC3F7?style=for-the-badge&logo=googlechrome&logoColor=0d1117" alt="Portfolio" />
+    <img src="https://img.shields.io/badge/View_Portfolio-4FC3F7?style=for-the-badge&logo=googlechrome&logoColor=0d1117" alt="Portfolio" />
   </a>
+  <a href="mailto:YOUR_EMAIL_HERE">
+    <img src="https://img.shields.io/badge/Hire_Me_via_Email-0e7490?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+  <a href="https://wa.me/254YOUR_PHONE_NUMBER">
+    <img src="https://img.shields.io/badge/WhatsApp_Me-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp" />
+  </a>
+  <img src="https://komarev.com/ghpvc/?username=K9-coder40&label=Profile%20Views&color=0e7490&style=for-the-badge" alt="Profile views" />
 </div>
 
 <img src="assets/divider.svg" width="100%" alt="" />
 
-## 👋 About Me
+## 💼 How I Help Businesses
 
-I'm **Ephantus Langat (`@E-K9Coder40`)**, a Full-Stack Web & Android Developer and Agricultural Education student at Egerton University.
+I'm **Ephantus Langat (`@E-K9Coder40`)**, a Web & Android Developer based in Nakuru/Njoro, Kenya.
 
-I build software that solves everyday local problems — from PSV travel booking and M-Pesa payment flows to digital tools for farmers and small clinics. Currently completing the App & Web Development (MIT) program at eMobilis Institute while shipping live web and mobile products.
+I build practical, mobile-ready systems that help businesses **collect M-Pesa payments automatically, take bookings online, and cut out manual paperwork.**
 
-- **Backend & Web:** Python, Django (`django-daraja` for M-Pesa STK Push), HTML, CSS, Bootstrap, JavaScript
-- **Mobile:** Kotlin, Jetpack Compose, Retrofit, Android Studio
-- **Cloud & Data:** Firebase (Auth & Realtime Database), Supabase, Render, Netlify, GitHub Pages
+- **Business Websites & Landing Pages** — Clean, fast sites built to turn visitors into calls and WhatsApp leads.
+- **M-Pesa Payment & Booking Systems** — Automated **STK Push** payments, e-tickets/receipts, and rent or order reconciliation.
+- **Android Mobile Apps** — Easy-to-use customer or staff apps connected to live cloud databases.
+- **Fixes, Upgrades & Deployment** — Polishing existing sites, adding new features, and getting projects live on reliable hosting.
+
+<img src="assets/divider.svg" width="100%" alt="" />
+
+### 🚀 Live Work & Case Studies
+
+| Project | What It Does for Users | Live Demo |
+| :--- | :--- | :--- |
+| **TravStyleKE** | Online PSV ticket booking + automated M-Pesa STK Push payments & e-tickets (Web & Android) | [Live Web](https://travstyle.onrender.com) |
+| **TechGri** | Digital agricultural extension and marketplace platform for farmers & buyers | [Live Site](https://techgri.netlify.app) |
+| **MobifabrosClinic** | Clinic appointments and patient inquiries on web & Android with real-time database | *Demo on request* |
+| **Developer Portfolio** | Full showcase of web & mobile projects | [View Portfolio](https://k9-coder40.github.io/portfolio/) |
+
+<img src="assets/divider.svg" width="100%" alt="" />
+
+### 🤝 How We Work Together
+
+1. **Free 15-min chat** — Share your goal on WhatsApp or email.
+2. **Clear scope & quote** — Fixed milestone pricing (**40% deposit / 40% preview / 20% launch**).
+3. **Fast delivery & handover** — Deployed live, tested on mobile, with simple guidance on how to run it.
 
 <img src="assets/divider.svg" width="100%" alt="" />
 
@@ -52,15 +78,6 @@ I build software that solves everyday local problems — from PSV travel booking
 
 <img src="assets/divider.svg" width="100%" alt="" />
 
-### 🚀 Selected Projects
-
-- **TravStyleKE** — Unified web & Android travel booking platform built with Django, M-Pesa STK Push integration, Kotlin, and Retrofit ([Live Web](https://travstyle.onrender.com))
-- **TechGri** — Agricultural extension and marketplace web platform ([Live Site](https://techgri.netlify.app))
-- **MobifabrosClinic** — Web and Android app built with Jetpack Compose and Firebase Authentication / Realtime Database
-- **Developer Portfolio** — Explore more work at [k9-coder40.github.io/portfolio](https://k9-coder40.github.io/portfolio/)
-
-<img src="assets/divider.svg" width="100%" alt="" />
-
 ### 📊 GitHub Activity & Stats
 
 <div align="center">
@@ -71,12 +88,6 @@ I build software that solves everyday local problems — from PSV travel booking
 <div align="center">
   <img height="150" src="profile/top-langs.svg" alt="Top languages" />
 </div>
-
-## 🎯 What I'm Building Toward
-
-- Shipping scalable web and Android systems used daily across East Africa
-- Bridging software engineering and practical agri-tech solutions for real communities
-- Consistently building, documenting, and open-sourcing tools that help other developers ship faster
 
 ## 💡 Philosophy
 

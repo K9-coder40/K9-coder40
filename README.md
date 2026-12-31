@@ -9,10 +9,10 @@
   <a href="https://k9-coder40.github.io/portfolio/">
     <img src="https://img.shields.io/badge/View_Portfolio-4FC3F7?style=for-the-badge&logo=googlechrome&logoColor=0d1117" alt="Portfolio" />
   </a>
-  <a href="mailto:YOUR_EMAIL_HERE">
+  <a href="mailto:ephantus13769@gmail.com">
     <img src="https://img.shields.io/badge/Hire_Me_via_Email-0e7490?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
-  <a href="https://wa.me/254YOUR_PHONE_NUMBER">
+  <a href="https://wa.me/254758033204">
     <img src="https://img.shields.io/badge/WhatsApp_Me-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp" />
   </a>
   <img src="https://komarev.com/ghpvc/?username=K9-coder40&label=Profile%20Views&color=0e7490&style=for-the-badge" alt="Profile views" />
